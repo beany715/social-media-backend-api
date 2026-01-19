@@ -1,0 +1,4 @@
+i am building a backend for social media platform: 
+1. create a User table in SQL
+2. Build a Python script for sign-ups
+3. Implement "follow" logic for user needs
